@@ -1,0 +1,87 @@
+[
+    {"id": 1,
+    "title": "Свеча лаванда",
+    "vendor_code": "001",
+    "description": "Аромат для расслабления",
+    "price": 300,
+    "img": "./images/lavender_candle.jpg"
+    },
+
+   {"id": 2,
+    "title": "Свеча кофе виски",
+    "vendor_code": "002",
+    "description": "Вечерний аромат",
+    "price": 500,
+    "img": "./images/coffee_wisky.jpg"
+    },
+
+    {"id": 3,
+     "title": "Свеча амбра и пионы",
+     "vendor_code": "003",
+     "description": "Аромат для свежести",
+     "price": 600,
+     "img": "./images/amber.jpg"
+
+    },
+
+    {"id": 4,
+     "title": "Гирлянда теплый свет",
+     "vendor_code": "004",
+     "description": "Для уютных вечеров",
+     "price": 1600,
+     "img": "./images/004.jpg"
+    },
+
+    {"id": 5,
+     "title": "Гирлянда звездная",
+     "vendor_code": "005",
+     "description": "Атмосфера ночи",
+     "price": 2300,
+     "img": "./images/005.jpg"
+    },
+
+    {"id": 6,
+     "title": "Гирлянда разноцветная",
+     "vendor_code": "006",
+     "description": "Для ярких впечатлений",
+     "price": 2700,
+     "img": "./images/006.jpg"
+    },
+    
+    {"id": 7,
+     "title": "Плед пушистный",
+     "vendor_code": "007",
+     "description": "Согреет в холода",
+     "price": 3300,
+     "img": "./images/007.jpg"
+    },
+
+    {"id": 8,
+     "title": "Ночник-луна",
+     "vendor_code": "008",
+     "description": "Лунная ночь",
+     "price": 2900,
+     "img": "./images/008.jpg"
+    },
+    {"id": 9,
+     "title": "Подушка-печенье",
+     "vendor_code": "009",
+     "description": "Креативная идея для дома",
+     "price": 3300,
+     "img": "./images/009.jpg"
+    },
+    {"id": 10,
+     "title": "Настольный органайзер",
+     "vendor_code": "010",
+     "description": "Упорядочивает беспорядок",
+     "price": 1300,
+     "img": "./images/010.jpg"
+    },
+    {"id": 11,
+     "title": "Кресло-облако",
+     "vendor_code": "011",
+     "description": "Отдохнуть между делом",
+     "price": 3900,
+     "img": "./images/011.jpg"
+    }
+]
