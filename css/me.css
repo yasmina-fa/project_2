@@ -1,0 +1,16 @@
+.people {
+  width: 220px;
+  height: 260px;
+  object-fit: cover;
+} /*для выравнивания фото в программе*/
+.card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+} /*мягкая тень и округление углов у карточек на странице программы*/
+#node_for_insert li {
+  transition: transform 0.2s ease;
+}
+
+#node_for_insert li:hover {
+  transform: translateY(-4px);
+}/*при наведении на карточки товаров в магазине срабатывает плавный эффект поднятия*/
